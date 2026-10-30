@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "careerthread",
+  "version": "0.1.0",
+  "description": "Maintain career evidence, find suitable jobs, build structured CVs, and complete authorized applications with your own agent.",
+  "author": { "name": "CareerThread" },
+  "homepage": "https://careerthread.pages.dev",
+  "repository": "https://github.com/MohammadRRamis/careerthread-plugin",
+  "keywords": ["career", "cv", "jobs", "applications"],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/careerthread-onboarding/SKILL.md"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+---
+name: careerthread-onboarding
+description: Set up or diagnose the CareerThread connection, account access, and available career, CV, search, or browser capabilities.
+---
+
+# Connect CareerThread
+
+Call CareerThread `account`, then `schemas` and `read_career`. If authentication is missing, use the host's OAuth connection flow. The user must have an invited Google account. Do not ask for database credentials, copy access tokens, or connect directly to Postgres.
+
+Explain which capabilities are available in this session: reading a supplied CV/file, web research, browser interaction, file download/upload, and application-related sign-in or verification. MCP access does not itself provide these capabilities. Use only available tools and honor their permission requirements. If a required capability is absent, explain the exact missing connection and continue independent authorized work.
+
+For an empty profile, offer to import a user-supplied CV or gather career facts conversationally. Save incomplete information as a career draft. Unknown information remains unknown. Confirm ambiguities and new inferred facts before treating them as canonical evidence.
+
+Route career maintenance to careerthread-career, discovery to careerthread-jobs, CVs to careerthread-cv, and authorized applications to careerthread-apply. A request for research or CV generation does not authorize applications.
