@@ -1,0 +1,11 @@
+{
+  "name": "careerthread",
+  "displayName": "CareerThread",
+  "version": "0.2.0",
+  "description": "Keep career evidence in one place, tailor supported CVs, and prepare authorized applications with your own assistant.",
+  "author": { "name": "CareerThread" },
+  "homepage": "https://careerthread.pages.dev/getting-started",
+  "privacyPolicyUrl": "https://careerthread.pages.dev/privacy",
+  "repository": "https://github.com/MohammadRRamis/careerthread-plugin",
+  "keywords": ["career", "cv", "jobs", "applications"]
+}

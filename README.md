@@ -4,6 +4,27 @@ Bring your own agent to maintain career evidence, discover jobs, build structure
 
 Start with the [friends onboarding guide](https://careerthread.pages.dev/getting-started) for ChatGPT, Claude, Codex, and Claude Code.
 
+## Install in Claude
+
+Open Claude's Plugins page, choose **Add → Add marketplace → Add from a repository**, and enter `MohammadRRamis/careerthread-plugin`. Open the CareerThread marketplace, add the CareerThread plugin, and connect using your invited Google account. The plugin bundles all five skills and the hosted MCP connection; no server URL or project checkout is needed. Plugins installed on your Claude account also sync to compatible Claude Code versions signed in to the same account.
+
+## Install in Claude Code
+
+Run this in your terminal:
+
+```sh
+claude plugin install careerthread --marketplace MohammadRRamis/careerthread-plugin
+```
+
+For older clients, add the marketplace and install separately:
+
+```sh
+claude plugin marketplace add MohammadRRamis/careerthread-plugin
+claude plugin install careerthread@careerthread
+```
+
+Start a new session, open `/mcp`, and authenticate CareerThread with your invited Google account. The five bundled skills become available alongside the MCP tools.
+
 ## Install in Codex
 
 Add the marketplace:
@@ -35,3 +56,5 @@ Your agent supplies AI, search, local file reading, and compatible browser tools
 - Prepare this application for review, without submitting it
 
 Invitations are required during the beta. Never share passwords or database access with an agent. Authenticated tools only access the connected account.
+
+[Privacy policy](https://careerthread.pages.dev/privacy)

@@ -1,0 +1,14 @@
+{
+  "name": "careerthread",
+  "owner": { "name": "CareerThread" },
+  "metadata": {
+    "description": "CareerThread skills and a hosted career evidence connection for Claude and Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "careerthread",
+      "source": "./",
+      "description": "Career evidence, supported CVs, and application workflows with a private hosted MCP connection."
+    }
+  ]
+}
