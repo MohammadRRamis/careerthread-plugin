@@ -2,6 +2,8 @@
 
 Bring your own agent to maintain career evidence, discover jobs, build structured CVs, and complete authorized applications.
 
+Start with the [friends onboarding guide](https://careerthread.pages.dev/getting-started) for ChatGPT, Claude, Codex, and Claude Code.
+
 ## Install in Codex
 
 Add the marketplace:
@@ -17,6 +19,8 @@ Sign in with your invited Google account in the browser opened by the last comma
 ## Other MCP clients
 
 Connect to `https://careerthread-api.fly.dev/mcp` using OAuth. The server exposes standard Streamable HTTP tools and discovery metadata. The bundled skills are portable instructions; installation support varies by client. Codex is the primary tested plugin client.
+
+Without installed skills, call `account`, `get_guidance` with `topic: "onboarding"`, `schemas`, and `read_career`. Read the `career`, `cv`, `jobs`, or `applications` guidance before that task. The `cv` response includes the full CV rules, provenance requirements, and PDF review workflow. These are the same sanitized instructions shipped in this plugin.
 
 ## What runs where
 

@@ -12,3 +12,5 @@ Explain which capabilities are available in this session: reading a supplied CV/
 For an empty profile, offer to import a user-supplied CV or gather career facts conversationally. Save incomplete information as a career draft. Unknown information remains unknown. Confirm ambiguities and new inferred facts before treating them as canonical evidence.
 
 Route career maintenance to careerthread-career, discovery to careerthread-jobs, CVs to careerthread-cv, and authorized applications to careerthread-apply. A request for research or CV generation does not authorize applications.
+
+The same workflows are available through `get_guidance` without installing skills. Read the `career`, `cv`, `jobs`, or `applications` topic before that task. The CV topic includes the complete CV rules. Use `schemas` for current data shapes and the connected user's policy; never apply the operator's personal history or defaults to another user.
