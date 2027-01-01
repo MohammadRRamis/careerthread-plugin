@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "careerthread": {
+      "type": "http",
+      "url": "https://careerthread-api.fly.dev/mcp"
+    }
+  }
+}
