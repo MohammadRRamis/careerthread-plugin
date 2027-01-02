@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "careerthread",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Maintain career evidence, find suitable jobs, build structured CVs, and complete authorized applications with your own agent.",
   "author": { "name": "CareerThread" },
   "homepage": "https://careerthread.pages.dev",
