@@ -7,7 +7,11 @@ description: Import, add, or correct the connected user's career facts, experien
 
 Read `schemas` and `read_career` first. Use `read_application_data` only when private application fields are relevant and authorized. The server supplies the connected user's records; never substitute sample or another person's information.
 
-Extract facts faithfully from the supplied CV or the user's explicit statements. Capture employer, canonical title, dates at recorded precision, role-specific context, actions, achieved outcomes, tools, scope, audience, metrics and qualifiers. Keep intended outcomes distinct from achieved outcomes. Do not infer specific tools, ownership, numerical baselines, nationality, work authorization, or language proficiency.
+Extract facts faithfully from the supplied CV or the user's explicit statements. Capture employer, canonical title, and dates at recorded precision as entry fields. Do not infer specific tools, ownership, numerical baselines, nationality, work authorization, or language proficiency.
+
+Everything about the work itself goes in stories. A story is one free-form text in the `story` field, for experience, projects, and activities alike. Let the person talk: invite them to tell you what happened in that job or project, what they were responsible for, what they did, and how it turned out, in any order. Never ask them to fill in separate context, action, or outcome fields, or to restructure what they said. Save their account close to their own words, including every tool, number, qualifier, scope, and audience they mention. When a result was a goal, or they are unsure it happened, keep that wording in the text so it is never read as achieved.
+
+When importing a CV, create the entries and turn what it says about each one into stories, one per distinct piece of work. Then look for what is missing, such as thin roles, results without numbers, or unclear personal contribution, and ask about the most useful gaps a few at a time in plain conversation. Add the answers to the matching story. Skipping a question is fine.
 
 Ask focused questions about ambiguity, overlap, conflicts, and missing required information. Do not rewrite canonical facts merely to make a job application stronger. Preserve existing stable entry/story IDs and archive unwanted entries rather than removing referenced records. Keep related/continued stories connected to prevent duplicated achievements.
 

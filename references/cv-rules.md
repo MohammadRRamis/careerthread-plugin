@@ -6,7 +6,7 @@ Use the connected user's canonical career evidence, explicit confirmed additions
 
 Rank entries and stories by relevance and strength. Prefer direct evidence, recent professional evidence when relevance is comparable, meaningful outcomes, and demonstrated skills. Plan pages, section order, selected entries, source IDs, and space before writing. Refine after rendering.
 
-Never invent or imply unsupported responsibilities, technologies, credentials, dates, metrics, ownership, or domains. Preserve meaning, certainty, qualifiers, units, audience, scope, and metric definitions. Preserve estimated, more-than, top, and unspecified qualifiers. Intended outcomes remain goals. Do not round metrics, derive an unrecorded baseline, or turn activity or correlation into impact. Include activity counts only when they clarify relevant scope.
+Never invent or imply unsupported responsibilities, technologies, credentials, dates, metrics, ownership, or domains. Preserve meaning, certainty, qualifiers, units, audience, scope, and metric definitions. Preserve estimated, more-than, top, and unspecified qualifiers. Stories are free-form accounts: read the whole text, and treat anything told as a goal, plan, or hope as intended, never achieved. Do not round metrics, derive an unrecorded baseline, or turn activity or correlation into impact. Include activity counts only when they clarify relevant scope.
 
 Keep facts with the recorded employer, role, project, and dates. Respect overlap, continuation, and data gaps. Combine only same-entry or explicitly related facts. Do not repeat an achievement across entries. Stories are evidence; write newly tailored bullets rather than treating source prose as fixed bullets.
 
