@@ -10,7 +10,7 @@ Payments and messages to people require explicit task authorization. Routine ver
 
 Verify employer, exact role, location, full description, employer/ATS URL, availability, prior application state, and requested limits. Store board and employer URLs together. Check existing records before repeated research or applications. Assess responsibilities, domain, demonstrated skills, and scope rather than titles alone. Consider years thresholds transparently; do not invent tenure or mandatory qualifications.
 
-Statuses: discovered is unevaluated, preparing is CV/answer work, draft is incomplete or blocked, review is ready under an explicit review request, applied requires confirmed submission, rejected/withdrawn follow submission, skipped is set aside, and closed is unavailable before submission. Preserve historical applied dates and confirmation even after later status changes. Preparation is never applied; a blocker is never an unsolicited review handoff.
+Statuses: discovered is open but unevaluated, preparing is CV/answer work, draft is incomplete or blocked, review is ready under an explicit review request, applied requires confirmed submission, rejected/withdrawn follow submission, skipped is set aside, and closed is unavailable before submission. Preserve historical applied dates and confirmation even after later status changes. Preparation is never applied; a blocker is never an unsolicited review handoff.
 
 ## Facts and answers
 
